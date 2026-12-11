@@ -16,12 +16,48 @@ mantenimiento = {
     "ME006" : [35000, 10],
 }
 
+
 def leer_opcion():
-    print("===MENÚ===")
-    print("1.Unidades por área")
-    print("2.Búsqueda de equipos por rango de precio")
-    print("3.Actualizar precio de equipo")
-    print("4.Agregar equipo")
-    print("5.Eliminar equipo")
-    print("6.Salir")
+    while True:
+        print("===MENÚ===")
+        print("1.Unidades por área")
+        print("2.Búsqueda de equipos por rango de precio")
+        print("3.Actualizar precio de equipo")
+        print("4.Agregar equipo")
+        print("5.Eliminar equipo")
+        print("6.Salir")
+        try:
+            op=int(input("Ingrese una opción: "))
+            if op == 1:
+                unidades_area()
+            elif op == 2:
+                print("opcion 2")
+            elif op == 3:
+                print("opcion 3")
+            elif op == 4:
+                print("opcion 4")
+            elif op == 5:
+                print("opcion 5")
+            elif op == 6:
+                print("Programa finalizado.")
+                break
+            else:
+                print("Debe seleccionar una opción válida")
+        except ValueError:
+            print("Ingrese un valor entero positivo")
 leer_opcion()
+
+def unidades_area(equipos, mantenimiento, area):
+    area=input("Ingrese el área médica: ").lower()
+
+
+
+def busqueda_precio(equipos, mantenimiento, p_min, p_max):
+    print
+
+def buscar_codigo(diccionario, codigo):
+    print
+def actualizar_precio(mantenimiento, codigo, nuevo_precio):
+    print
+
+#for itme, key value 
