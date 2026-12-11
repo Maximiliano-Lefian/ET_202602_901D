@@ -47,9 +47,9 @@ def leer_opcion():
             print("Ingrese un valor entero positivo")
 leer_opcion()
 
-def unidades_area(equipos, mantenimiento, area):
+def unidades_area(equipos, mentenimiento, area):
     area=input("Ingrese el área médica: ").lower()
-
+    print(f"El total de unidades disponibles es: {equipos} ")
 
 
 def busqueda_precio(equipos, mantenimiento, p_min, p_max):
@@ -59,5 +59,3 @@ def buscar_codigo(diccionario, codigo):
     print
 def actualizar_precio(mantenimiento, codigo, nuevo_precio):
     print
-
-#for itme, key value 
